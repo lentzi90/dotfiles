@@ -111,6 +111,11 @@
         },
         {
           "paths": [
+            "/workspaces/workspace/cluster-api-provider-metal3"
+          ]
+        },
+        {
+          "paths": [
             "/workspaces/workspace/cluster-api-provider-openstack"
           ]
         },
@@ -127,6 +132,11 @@
         {
           "paths": [
             "/workspaces/workspace/kubernetes"
+          ]
+        },
+        {
+          "paths": [
+            "/workspaces/workspace/kubevirt"
           ]
         },
         {

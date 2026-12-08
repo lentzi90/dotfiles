@@ -12,3 +12,11 @@ rules:
     effect: allow
   - capability: fs_read
     effect: allow
+
+  # The MCP servers are reached through agent-mcp-connect.sh and run on the host
+  # (github-mcp with --read-only, loki-mcp with query-only tools), so every tool
+  # they expose is safe to run without prompting. The autoApprove lists in
+  # mcp.json are not honoured by the permission engine on their own.
+  - capability: mcp
+    match: ["github-mcp/*", "loki-mcp/*"]
+    effect: allow

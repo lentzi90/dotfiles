@@ -8,3 +8,5 @@
 	defaultBranch = main
 [gitreview]
 	username = lennartj
+[pull]
+	rebase = true
