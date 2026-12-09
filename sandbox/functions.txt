@@ -1,0 +1,13 @@
+# Allowlist of functions/*.sh files to source for the "sandbox" persona.
+#
+# This persona is for ephemeral, no-secrets environments (disposable
+# containers, one-off cloud VMs, CI runners) — anywhere that should not have
+# host credentials, SSH/GPG identity, or the ability to manage other
+# sandboxes/VMs. See README.md for the full rationale.
+#
+# Only list files that are safe to source with no host secrets, no SSH/GPG
+# agent, and no sandbox/VM orchestration tools (msb, nono, openstack, ansible)
+# available. Blank lines and lines starting with # are ignored.
+
+kubectl.sh
+clusterctl.sh
