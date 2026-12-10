@@ -44,3 +44,9 @@ sbx_start() (
 sbx_create() {
     make -C "${WORKSPACE_DIR:-${HOME}/workspace}/devbox" sandbox NAME="${1:-box}"
 }
+
+# sbx_delete [name]
+# Remove the sandbox (default: box). Named volumes (agent state, docker data) are kept.
+sbx_delete() {
+    make -C "${WORKSPACE_DIR:-${HOME}/workspace}/devbox" sandbox-rm NAME="${1:-box}"
+}
