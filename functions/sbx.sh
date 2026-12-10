@@ -38,3 +38,9 @@ sbx_start() (
     export GITHUB_COPILOT_TOKEN GH_TOKEN
     msb start "${name}" && msb exec "${name}" -- start-dockerd
 )
+
+# sbx_create [name]
+# Create the sandbox (default: box); `make sandbox` reads GH_TOKEN from the keyring.
+sbx_create() {
+    make -C "${WORKSPACE_DIR:-${HOME}/workspace}/devbox" sandbox NAME="${1:-box}"
+}
