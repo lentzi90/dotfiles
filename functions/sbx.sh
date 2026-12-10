@@ -50,3 +50,22 @@ sbx_create() {
 sbx_delete() {
     make -C "${WORKSPACE_DIR:-${HOME}/workspace}/devbox" sandbox-rm NAME="${1:-box}"
 }
+
+# sbx_attach [name]
+# Open a bash shell in the sandbox (default: box). Starts it first (with
+# tokens from the keyring) if it is stopped; `make shell` then starts dockerd
+# and applies the dotfiles. Run `goose` from there.
+sbx_attach() {
+    local name=${1:-box} out
+    if ! out=$(sbx_start "${name}" 2>&1); then
+        # Already running is fine, anything else is a real error.
+        case ${out} in
+        *"already running"*) ;;
+        *)
+            echo "${out}" >&2
+            return 1
+            ;;
+        esac
+    fi
+    make -C "${WORKSPACE_DIR:-${HOME}/workspace}/devbox" shell NAME="${name}"
+}
