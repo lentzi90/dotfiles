@@ -107,6 +107,8 @@ Summarize per problem (not per cluster), most impactful first:
 | Problem | Category | Failed builds (jobs / branches) | First → last seen | Issue / PR | Root cause (confidence) | Suggested action |
 |---|---|---|---|---|---|---|
 
+Present in list form rather than as a table.
+
 Include the triage cluster link(s) and one or two Prow links for each problem.
 
 ### 6. Drafting new issues

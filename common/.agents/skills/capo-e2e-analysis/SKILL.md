@@ -123,7 +123,7 @@ Check where in this chain things stopped:
 ## Output Format
 
 1. **Summary** — One-line verdict
-2. **Test Results Table** — All tests with pass/fail/skip/interrupted status and duration
+2. **Test Results List** — All tests with pass/fail/skip/interrupted status and duration
 3. **Failure Details** — For each real failure: test name, error message, timeline, relevant log excerpts
 4. **Root Cause Assessment** — Best guess with confidence level
 5. **Suggested Next Steps** — What to investigate or whether to just re-trigger
