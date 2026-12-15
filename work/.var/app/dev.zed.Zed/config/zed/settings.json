@@ -40,6 +40,12 @@
   },
   "terminal": {
     "dock": "bottom",
+    "shell": {
+      "with_arguments": {
+        "program": "/bin/bash",
+        "args": ["-l"],
+      },
+    },
     "env": {
       "LD_LIBRARY_PATH": "",
       "LD_PRELOAD": "",
@@ -152,6 +158,27 @@
         {
           "paths": [
             "/workspaces/workspace/metal3-project-infra"
+          ]
+        }
+      ]
+    },
+    {
+      "host": "box",
+      "args": [],
+      "projects": [
+        {
+          "paths": [
+            "/workspace/baremetal-operator"
+          ]
+        },
+        {
+          "paths": [
+            "/workspace/estjorvas/ci-bot"
+          ]
+        },
+        {
+          "paths": [
+            "/workspace/estjorvas/metal3-mcp"
           ]
         }
       ]
