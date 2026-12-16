@@ -61,6 +61,11 @@
       "command": "loki-mcp.sh",
       "args": [],
     },
+    "jenkins-mcp": {
+      "enabled": true,
+      "command": "jenkins-mcp.sh",
+      "args": [],
+    },
   },
   "ssh_connections": [
     {

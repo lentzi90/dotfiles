@@ -42,6 +42,41 @@
       "command": "agent-mcp-connect.sh",
       "args": ["loki"],
       "autoApprove": ["loki_query", "loki_label_names", "loki_label_values"]
+    },
+    "jenkins-mcp": {
+      "command": "agent-mcp-connect.sh",
+      "args": ["jenkins"],
+      "autoApprove": [
+        "get_all_build_artifacts",
+        "get_all_items",
+        "get_all_nodes",
+        "get_all_plugins",
+        "get_all_queue_items",
+        "get_all_views",
+        "get_build",
+        "get_build_artifact",
+        "get_build_artifact_url",
+        "get_build_console_output",
+        "get_build_parameters",
+        "get_build_scripts",
+        "get_build_test_failures",
+        "get_build_test_report",
+        "get_item",
+        "get_item_config",
+        "get_item_parameters",
+        "get_node",
+        "get_node_config",
+        "get_pending_inputs",
+        "get_plugin",
+        "get_plugin_dependency_graph",
+        "get_plugins_with_backup",
+        "get_plugins_with_problems",
+        "get_plugins_with_updates",
+        "get_queue_item",
+        "get_running_builds",
+        "get_view",
+        "query_items"
+      ]
     }
   }
 }
